@@ -31,7 +31,7 @@ print the characters and its huffmancode.
 # EXP-11-Huffman Coding
 ```
 # Step 1: Get the input string
-input_string = "huffman coding"  # Example input string
+input_string = "DHINESHKUMAR L"  # Example input string
 ```
 ```
 # Step 2: Calculate frequency of each character in the input string
